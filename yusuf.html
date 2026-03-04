@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profil Mochammad Yusuf Adriansyah</title>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background-color: #f4f4f4;
+      animation: fadeIn 2s ease-in;
+      background-image: radial-gradient(rgba(0, 0, 0, 0.2) 10%, transparent 10%);
+      background-size: 10px 10px;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      animation: slideDown 1s ease-out;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+    nav ul li {
+      display: inline-block;
+      position: relative;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      position: relative;
+      padding-bottom: 5px;
+    }
+    nav ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0%;
+      height: 2px;
+      background-color: #f4a261;
+      transition: width 0.4s ease-in-out;
+    }
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+    nav ul li a:hover {
+      color: #f4a261;
+    }
+
+    .profile-picture {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid #333;
+      margin-top: 40px;
+      transition: transform 0.3s ease-in-out;
+      display: block;
+      margin: 20px auto;
+      animation: fadeInUp 1s ease-in-out;
+    }
+    .profile-picture:hover {
+      transform: scale(1.1);
+    }
+
+    section {
+      border: 2px solid #333;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+      width: 50%;
+      margin: 50px auto; 
+      text-align: center;
+      animation: fadeInUp 1s ease-in-out;
+    }
+    h2 {
+      text-align: center;
+    }
+
+    .school-link {
+      text-decoration: none;
+      color: black;
+      position: relative;
+      transition: color 0.3s ease-in-out;
+    }
+    .school-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 0%;
+      height: 3px;
+      background-color: #f4a261;
+      transition: width 0.3s ease-in-out;
+    }
+    .school-link:hover {
+      color: #f4a261;
+    }
+    .school-link:hover::after {
+      width: 100%;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        transform: translateY(50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <script>
+    window.onload = function () {
+      window.scrollTo(0, 0);
+    };
+  </script>
+
+  <header>
+    <h1>X RPL 3 - Mochammad Yusuf Adriansyah</h1>
+    <nav>
+      <ul>
+        <li><a href="#tentang-saya">Tentang Saya</a></li>
+        <li><a href="#ayah">Ayah</a></li>
+        <li><a href="#ibu">Ibu</a></li>
+        <li><a href="#hobi">Hobi</a></li>
+        <li><a href="#school">Sekolah</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <img src="X RPL 3_20_Mochamad Yusuf Adriansyah (1).jpg" alt="Foto Profil Mochammad Yusuf Adriansyah" class="profile-picture" />
+
+  <section id="tentang-saya">
+    <h2>Tentang Saya</h2>
+    <p>
+      Nama saya Mochammad Yusuf Adriansyah. Saya berasal dari Tulungagung dan merupakan anak ketiga dari tiga bersaudara. Saat ini, saya menempuh pendidikan di SMK Telkom Malang.
+      Saya memiliki minat besar di bidang teknologi dan pengembangan web. Cita-cita saya adalah menjadi seorang Front-End Developer yang mampu menciptakan tampilan website menarik, responsif, dan user-friendly.
+    </p>
+  </section>
+
+  <section id="ayah">
+    <h2>Ayah Saya</h2>
+    <p>
+      Ayah saya berinisial , seorang polisi yang berdinas di Indonesia. Beliau sangat peduli terhadap pendidikan dan selalu memberikan yang terbaik bagi keluarga. Hobi beliau sama seperti saya, yaitu bermain badminton dan membuat berbagai peralatan di rumah.
+    </p>
+  </section>
+
+  <section id="ibu">
+    <h2>Ibu</h2>
+    <p>
+      Ibu saya berinisial LA, seorang ibu rumah tangga yang gemar merawat tanaman. Beliau tumbuh dalam lingkungan yang mengajarkan nilai kerja keras dan kesabaran.
+    </p>
+  </section>
+
+  <section id="hobi">
+    <h2>Hobi</h2>
+    <p>
+      Sejak kecil saya senang membongkar mainan dan memperbaiki barang rusak, sehingga menumbuhkan minat saya pada dunia otomotif. Selain itu saya juga sangat gemar bermain badminton.
+    </p>
+  </section>
+
+  <section id
